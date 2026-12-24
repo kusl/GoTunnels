@@ -7,7 +7,7 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-24T15:02:30-05:00
+  Generated at   : 2026-12-24T15:03:02-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
@@ -17,10 +17,10 @@ REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/golang/GoTunnels
   Branch         : main
-  Commit (full)  : bc35e0f3eaddd76d49c08d39fdcf7e31851b5795
-  Commit (short) : bc35e0f
-  Commit date    : 2026-11-15 19:52:55 -0500
-  Commit message : tear down
+  Commit (full)  : 0e371af286b69006c23ca56b2bcd83b06b3f731f
+  Commit (short) : 0e371af
+  Commit date    : 2026-12-24 15:02:58 -0500
+  Commit message : run scripts
   Remote origin  : git@github.com:kusl/GoTunnels.git
   Files included : 107
   Excluded path  : docs/llm/
@@ -798,14 +798,14 @@ func intervalLimiter(interval time.Duration, burst int) *httpx.RateLimiter {
   Relative path:         compose.yaml
   Absolute path:         /home/kushal/src/golang/GoTunnels/compose.yaml
   Size:                  7.7 KiB (7963 bytes)
-  Last modified:         2026-11-06 09:23:45.000000000 -0500
+  Last modified:         2026-12-24 15:02:58.843949974 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 69677879
+  Inode:                 122873880
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               7af4d0e05646e5d6b08ca7add33aec46af2efeba14396d8de1895cce9c965ee7
-  Last git commit:       440aae0 2026-10-16 12:11:10 -0400 add claude response
+  SHA-256:               32830489361c281b99dc0f0bbb6081db703e589eb25f5be39d460ef82d5728b9
+  Last git commit:       885c4d0 2026-12-23 21:33:34 +0000 Bump cloudflare/cloudflared from 2026.12.0 to 2026.12.2
 
 --- CONTENT ---
 # compose.yaml — the whole GoTunnels stack.
@@ -829,7 +829,7 @@ func intervalLimiter(interval time.Duration, burst int) *httpx.RateLimiter {
 
 services:
   db:
-    image: docker.io/library/postgres:18-alpine
+    image: docker.io/library/postgres:19-alpine
     environment:
       POSTGRES_USER: "${POSTGRES_USER:-gotunnels}"
       POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set (run scripts/up.sh)}"
@@ -932,14 +932,14 @@ services:
     restart: unless-stopped
 
   cloudflared-frontend:
-    image: docker.io/cloudflare/cloudflared:2026.10.1
+    image: docker.io/cloudflare/cloudflared:2026.12.2
     depends_on:
       - frontend
     command: ["tunnel", "--no-autoupdate", "--url", "http://frontend:8080"]
     restart: unless-stopped
 
   cloudflared-api:
-    image: docker.io/cloudflare/cloudflared:2026.10.1
+    image: docker.io/cloudflare/cloudflared:2026.12.2
     # No depends_on for the same reason as the frontend service above:
     # cloudflared retries its upstream connection, so start order does not
     # matter, and a --requires link here would again block recreating the api
@@ -19474,7 +19474,7 @@ done
   Files dumped   : 107
   Total size     : 615.4 KiB (630218 bytes)
   Output file    : /home/kushal/src/golang/GoTunnels/docs/llm/dump.txt
-  Completed at   : 2026-12-24T15:02:33-05:00
+  Completed at   : 2026-12-24T15:03:05-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
