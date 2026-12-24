@@ -7,20 +7,20 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-11-06T10:16:57-05:00
+  Generated at   : 2026-12-24T15:02:30-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
-  OS             : Linux 7.2.15-200.fc44.x86_64 x86_64
+  OS             : Linux 7.3.10-300.fc45.x86_64 x86_64
 
 REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/golang/GoTunnels
   Branch         : main
-  Commit (full)  : b17147909f7b252bc3ecd43d12200748ec752fe5
-  Commit (short) : b171479
-  Commit date    : 2026-11-06 10:16:47 -0500
-  Commit message : add claude response
+  Commit (full)  : bc35e0f3eaddd76d49c08d39fdcf7e31851b5795
+  Commit (short) : bc35e0f
+  Commit date    : 2026-11-15 19:52:55 -0500
+  Commit message : tear down
   Remote origin  : git@github.com:kusl/GoTunnels.git
   Files included : 107
   Excluded path  : docs/llm/
@@ -3518,7 +3518,7 @@ hr.author-sep { border: 0; border-top: 1px solid var(--border); margin: 6px 0; }
   Owner:                 kushal:kushal
   Inode:                 69677909
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               d1f788b91512090800429d07ed801b5d079e08b5b5557b67779668eeb8d1d4d0
   Last git commit:       440aae0 2026-10-16 12:11:10 -0400 add claude response
 
@@ -3685,7 +3685,7 @@ export const Api = {
   Owner:                 kushal:kushal
   Inode:                 69677910
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               0c392a07c9c68e840f97b8558f72779d4d8c24f1de0ecf1cab6d9fc5da53111d
   Last git commit:       440aae0 2026-10-16 12:11:10 -0400 add claude response
 
@@ -3897,7 +3897,7 @@ void initThemePicker();
   Owner:                 kushal:kushal
   Inode:                 69677911
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               9afff186d9996c47bd52fb98c8abd40d7494ffeae0a910fe16bd014ac68b7e04
   Last git commit:       95ea6d9 2026-07-01 16:49:07 -0400 add claude response
 
@@ -3935,7 +3935,7 @@ export function loadConfig() {
   Owner:                 kushal:kushal
   Inode:                 69677912
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               6e8cdaa1f85df65b51f3979db1a7cb47fe6fb070474e43198eeeb7394477b085
   Last git commit:       95ea6d9 2026-07-01 16:49:07 -0400 add claude response
 
@@ -4012,7 +4012,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677913
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               49ac42cd50512345c9c94e8243e6d5208e0a3666e6a752bc2ffcb569afa778f4
   Last git commit:       8f17e75 2026-07-04 17:45:11 -0400 add all changes
 
@@ -4763,7 +4763,7 @@ void boot();
   Owner:                 kushal:kushal
   Inode:                 69677914
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               41a1af01efdd7a3e19517ef2445fae7d754739d304f485a4fe2ff5ab63759dde
   Last git commit:       95ea6d9 2026-07-01 16:49:07 -0400 add claude response
 
@@ -4815,7 +4815,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677915
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               c7c310547bd3ac8a3c0b41be4a869917daf335a1706a3ce64bd43d83f6c4e76a
   Last git commit:       95ea6d9 2026-07-01 16:49:07 -0400 add claude response
 
@@ -4897,7 +4897,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677916
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               4ab9064807a2ac42d555146c8277a7a953d485cf018f4f0033608bc6a5449092
   Last git commit:       fd88d04 2026-07-06 02:35:59 -0400 add claude response
 
@@ -5527,7 +5527,7 @@ void boot();
   Owner:                 kushal:kushal
   Inode:                 69677917
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               8dafbd0f9047d5765742578c402ff0159aa00a362d4714f051f2a0a3b3bbc762
   Last git commit:       fd88d04 2026-07-06 02:35:59 -0400 add claude response
 
@@ -5629,7 +5629,7 @@ void main();
   Owner:                 kushal:kushal
   Inode:                 69677918
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               715df3fbf17b70a88819b601c8ce91becfda8793a7bc841022a0cc3e7cd8a9a4
   Last git commit:       440aae0 2026-10-16 12:11:10 -0400 add claude response
 
@@ -5787,7 +5787,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677919
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               607e6328a2f2c463d8ded1477413e8ec9955a7b4a558be1ef59e5946ca7d6b85
   Last git commit:       fd88d04 2026-07-06 02:35:59 -0400 add claude response
 
@@ -5881,7 +5881,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677920
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               f15e6dabb778b1204fe5b99ea07e0cdb08c5cd6ed2ef0c4c4b1687c169ec5fbd
   Last git commit:       fd88d04 2026-07-06 02:35:59 -0400 add claude response
 
@@ -5930,7 +5930,7 @@ main();
   Owner:                 kushal:kushal
   Inode:                 69677921
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               b393417d37410387d340b935481a88fb266c2f168b9e7dc80b21b1b709ea3973
   Last git commit:       440aae0 2026-10-16 12:11:10 -0400 add claude response
 
@@ -19474,7 +19474,7 @@ done
   Files dumped   : 107
   Total size     : 615.4 KiB (630218 bytes)
   Output file    : /home/kushal/src/golang/GoTunnels/docs/llm/dump.txt
-  Completed at   : 2026-11-06T10:17:00-05:00
+  Completed at   : 2026-12-24T15:02:33-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
