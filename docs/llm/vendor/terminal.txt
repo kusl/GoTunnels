@@ -205,3 +205,298 @@ real	0m55.771s
 user	0m10.172s
 sys	0m5.359s
 kushal@fedora:~/src/golang/GoTunnels$ cd ~/src/golang/GoTunnels/; time bash scripts/run.sh > docs/llm/vendor/output.txt;
+[gotunnels] regenerating docs/llm/dump.txt via export.sh
+[gotunnels] running test suite before startup…
+[gotunnels] verifying the API builds…
+[gotunnels] using runtime: podman / compose: podman-compose
+Trying to pull docker.io/library/golang:1.27-trixie...
+Getting image source signatures
+Copying blob 3cdf38d62764 skipped: already exists  
+Copying blob 4f4fb700ef54 skipped: already exists  
+Copying blob a77ffc89b04d skipped: already exists  
+Copying blob dd02494ead16 skipped: already exists  
+Copying blob 690722e8f1df skipped: already exists  
+Copying blob 698d49b613c7 skipped: already exists  
+Copying blob b0a8c25fcc4a skipped: already exists  
+Copying config 78748f1142 done   | 
+Writing manifest to image destination
+go: downloading go.opentelemetry.io/otel v1.48.0
+go: downloading go.opentelemetry.io/otel/metric v1.48.0
+go: downloading go.opentelemetry.io/otel/trace v1.48.0
+go: downloading github.com/jackc/pgx/v5 v5.13.0
+go: downloading github.com/go-webauthn/webauthn v0.18.2
+go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
+go: downloading go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.24.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.48.0
+go: downloading github.com/pquerna/otp v1.5.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0
+go: downloading go.opentelemetry.io/otel/sdk/log v1.48.0
+go: downloading go.opentelemetry.io/otel/sdk/metric v1.48.0
+go: downloading golang.org/x/crypto v0.62.0
+go: downloading go.opentelemetry.io/otel/sdk v1.48.0
+go: downloading github.com/boombuler/barcode v1.0.1-0.20190219062509-6c824513bacc
+go: downloading go.opentelemetry.io/otel/log v1.48.0
+go: downloading github.com/felixge/httpsnoop v1.1.0
+go: downloading github.com/google/uuid v1.6.0
+go: downloading github.com/tinylib/msgp v1.6.4
+go: downloading github.com/go-webauthn/x v0.3.1
+go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+go: downloading github.com/golang-jwt/jwt/v5 v5.3.1
+go: downloading github.com/google/go-tpm v0.9.8
+go: downloading github.com/fxamacker/cbor/v2 v2.9.4
+go: downloading golang.org/x/sync v0.25.0
+go: downloading github.com/jackc/puddle/v2 v2.2.3
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading golang.org/x/text v0.45.0
+go: downloading golang.org/x/sys v0.51.0
+go: downloading github.com/go-logr/logr v1.4.4
+go: downloading github.com/go-logr/stdr v1.2.2
+go: downloading go.opentelemetry.io/proto/slim/otlp v1.11.1
+go: downloading google.golang.org/protobuf v1.36.12
+go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+go: downloading github.com/philhofer/fwd v1.2.0
+go: downloading github.com/x448/float16 v0.8.4
+go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+go: downloading github.com/cespare/xxhash/v2 v2.3.0
+go: downloading github.com/cenkalti/backoff/v7 v7.0.3
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading go.uber.org/mock v0.6.0
+go: downloading github.com/google/go-cmp v0.7.0
+go: downloading go.opentelemetry.io/otel/metric/x v0.70.0
+go: downloading go.uber.org/goleak v1.3.0
+go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.24.0
+go: downloading google.golang.org/grpc v1.85.0
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+go: downloading github.com/google/go-tpm-tools v0.3.13-0.20230620182252-4639ecce2aba
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972
+go: downloading golang.org/x/net v0.65.0
+go: downloading gonum.org/v1/gonum v0.17.0
+go: downloading github.com/golang/protobuf v1.5.4
+[gotunnels] build ok
+[gotunnels] checking gofmt, go fix modernizers, and running go vet…
+go: downloading github.com/jackc/pgx/v5 v5.13.0
+go: downloading go.opentelemetry.io/otel v1.48.0
+go: downloading github.com/go-webauthn/webauthn v0.18.2
+go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
+go: downloading go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.24.0
+go: downloading go.opentelemetry.io/otel/metric v1.48.0
+go: downloading go.opentelemetry.io/otel/trace v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.48.0
+go: downloading github.com/pquerna/otp v1.5.0
+go: downloading go.opentelemetry.io/otel/sdk/log v1.48.0
+go: downloading golang.org/x/crypto v0.62.0
+go: downloading go.opentelemetry.io/otel/sdk/metric v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0
+go: downloading go.opentelemetry.io/otel/sdk v1.48.0
+go: downloading github.com/boombuler/barcode v1.0.1-0.20190219062509-6c824513bacc
+go: downloading github.com/felixge/httpsnoop v1.1.0
+go: downloading go.opentelemetry.io/otel/log v1.48.0
+go: downloading github.com/google/uuid v1.6.0
+go: downloading github.com/tinylib/msgp v1.6.4
+go: downloading github.com/go-webauthn/x v0.3.1
+go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+go: downloading github.com/golang-jwt/jwt/v5 v5.3.1
+go: downloading github.com/google/go-tpm v0.9.8
+go: downloading github.com/fxamacker/cbor/v2 v2.9.4
+go: downloading golang.org/x/sync v0.25.0
+go: downloading github.com/jackc/puddle/v2 v2.2.3
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading golang.org/x/text v0.45.0
+go: downloading golang.org/x/sys v0.51.0
+go: downloading github.com/go-logr/logr v1.4.4
+go: downloading github.com/go-logr/stdr v1.2.2
+go: downloading go.opentelemetry.io/proto/slim/otlp v1.11.1
+go: downloading google.golang.org/protobuf v1.36.12
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading go.uber.org/mock v0.6.0
+go: downloading github.com/google/go-cmp v0.7.0
+go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+go: downloading go.uber.org/goleak v1.3.0
+go: downloading go.opentelemetry.io/otel/metric/x v0.70.0
+go: downloading github.com/philhofer/fwd v1.2.0
+go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+go: downloading github.com/x448/float16 v0.8.4
+go: downloading github.com/cespare/xxhash/v2 v2.3.0
+go: downloading github.com/cenkalti/backoff/v7 v7.0.3
+go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.24.0
+go: downloading google.golang.org/grpc v1.85.0
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+go: downloading github.com/google/go-tpm-tools v0.3.13-0.20230620182252-4639ecce2aba
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972
+go: downloading golang.org/x/net v0.65.0
+go: downloading github.com/golang/protobuf v1.5.4
+go: downloading gonum.org/v1/gonum v0.17.0
+[gotunnels] gofmt + go fix + go vet clean
+[gotunnels] running unit tests…
+go: downloading go.opentelemetry.io/otel v1.48.0
+go: downloading github.com/jackc/pgx/v5 v5.13.0
+go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
+go: downloading go.opentelemetry.io/otel/metric v1.48.0
+go: downloading go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
+go: downloading github.com/go-webauthn/webauthn v0.18.2
+go: downloading go.opentelemetry.io/otel/trace v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.24.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.48.0
+go: downloading github.com/pquerna/otp v1.5.0
+go: downloading go.opentelemetry.io/otel/sdk/log v1.48.0
+go: downloading golang.org/x/crypto v0.62.0
+go: downloading go.opentelemetry.io/otel/sdk/metric v1.48.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0
+go: downloading go.opentelemetry.io/otel/sdk v1.48.0
+go: downloading github.com/boombuler/barcode v1.0.1-0.20190219062509-6c824513bacc
+go: downloading go.opentelemetry.io/otel/log v1.48.0
+go: downloading github.com/felixge/httpsnoop v1.1.0
+go: downloading golang.org/x/sys v0.51.0
+go: downloading github.com/go-logr/logr v1.4.4
+go: downloading github.com/go-logr/stdr v1.2.2
+go: downloading go.opentelemetry.io/proto/slim/otlp v1.11.1
+go: downloading google.golang.org/protobuf v1.36.12
+go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+go: downloading github.com/google/uuid v1.6.0
+go: downloading github.com/tinylib/msgp v1.6.4
+go: downloading github.com/go-webauthn/x v0.3.1
+go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+go: downloading github.com/golang-jwt/jwt/v5 v5.3.1
+go: downloading github.com/google/go-tpm v0.9.8
+go: downloading github.com/fxamacker/cbor/v2 v2.9.4
+go: downloading github.com/cespare/xxhash/v2 v2.3.0
+go: downloading github.com/cenkalti/backoff/v7 v7.0.3
+go: downloading golang.org/x/sync v0.25.0
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading github.com/google/go-cmp v0.7.0
+go: downloading go.uber.org/goleak v1.3.0
+go: downloading go.opentelemetry.io/otel/metric/x v0.70.0
+go: downloading go.uber.org/mock v0.6.0
+go: downloading github.com/jackc/puddle/v2 v2.2.3
+go: downloading google.golang.org/grpc v1.85.0
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading golang.org/x/text v0.45.0
+go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.24.0
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+go: downloading github.com/philhofer/fwd v1.2.0
+go: downloading github.com/x448/float16 v0.8.4
+go: downloading github.com/google/go-tpm-tools v0.3.13-0.20230620182252-4639ecce2aba
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+go: downloading golang.org/x/net v0.65.0
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+go: downloading github.com/golang/protobuf v1.5.4
+go: downloading gonum.org/v1/gonum v0.17.0
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972
+[gotunnels] unit tests passed
+[gotunnels] bringing the stack up…
+[gotunnels] using runtime: podman / compose: podman-compose
+[gotunnels] using existing /home/kushal/src/golang/GoTunnels/.env
+[gotunnels] reset tunnel-derived env (RP_ID / RP_ORIGINS / CORS) to bootstrap defaults
+[gotunnels] project (instance): gotunnels-xdoyug
+[gotunnels] telemetry host.name: fedora
+[gotunnels] removing any previous deployment of gotunnels-xdoyug (containers + volumes)…
+[gotunnels] clean slate
+[gotunnels] pulling images and building…
+Trying to pull docker.io/library/postgres:19-alpine...
+Trying to pull docker.io/cloudflare/cloudflared:2026.12.2...
+Getting image source signatures
+Getting image source signatures
+Copying blob 2780920e5dbf done   | 
+Copying blob fc4330146a1c [--------------------------------------] 0.0b / 283.4KiB
+Copying blob fc4330146a1c [=======================>--------------] 175.4KiB / 283.4KiB | 5.7 MiB/s
+Copying blob c172f21841df [--------------------------------------] 0.0b / 12.4KiB
+Copying blob c172f21841df [--------------------------------------] 0.0b / 12.4KiB | 0.0 b/s
+Copying blob 777e9d0975e4 [--------------------------------------] 0.0b / 251.7KiB
+Copying blob 777e9d0975e4 [--------------------------------------] 0.0b / 251.7KiB | 0.0 b/s
+Copying blob d6b1b89eccac [--------------------------------------] 0.0b / 31.3KiB
+Copying blob 2780920e5dbf done   | 
+Copying blob fc4330146a1c done   | 
+Copying blob c172f21841df done   | 
+Copying blob 777e9d0975e4 done   | 
+Copying blob d6b1b89eccac done   | 
+Copying blob 47022ed985f7 done   | 
+Copying blob 7c12895b777b done   | 
+Copying blob 3214acf345c0 done   | 
+Copying blob 52630fc75a18 done   | 
+Copying blob dd64bf2dd177 done   | 
+Copying blob 4058153c2a5f done   | 
+Copying blob da0a1c98e295 done   | 
+Copying blob 4058153c2a5f done   | 
+Copying blob da0a1c98e295 done   | 
+Copying blob 1576f219ee81 done   | 
+Copying blob 6ef3612c12c9 done   | 
+Copying blob f137481e71a2 done   | 
+Copying blob 772197f6e2ad done   | 
+Copying blob 2c83b5472696 done   | 
+Copying blob 716123df6f5b done   | 
+Copying config c1832a53d8 done   | 
+Writing manifest to image destination
+{"level":"info","ts":1798148500.6917756,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+{"level":"info","ts":1798148500.6924782,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"warn","ts":1798148500.6924837,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/etc/caddy/Caddyfile","line":32}
+{"level":"info","ts":1798148500.6926787,"msg":"redirected default logger","from":"stderr","to":"stdout"}
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading go.uber.org/mock v0.6.0
+go: downloading github.com/google/go-cmp v0.7.0
+go: downloading go.uber.org/goleak v1.3.0
+go: downloading go.opentelemetry.io/otel/metric/x v0.70.0
+go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.24.0
+go: downloading github.com/google/go-tpm-tools v0.3.13-0.20230620182252-4639ecce2aba
+go: downloading github.com/golang/protobuf v1.5.4
+go: downloading gonum.org/v1/gonum v0.17.0
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+Trying to pull gcr.io/distroless/static-debian13:nonroot...
+Getting image source signatures
+Copying blob 2780920e5dbf skipped: already exists  
+Copying blob c172f21841df skipped: already exists  
+Copying blob fc4330146a1c skipped: already exists  
+Copying blob 777e9d0975e4 skipped: already exists  
+Copying blob d6b1b89eccac skipped: already exists  
+Copying blob 7c12895b777b skipped: already exists  
+Copying blob c3c9c2f21e6c skipped: already exists  
+Copying blob 3214acf345c0 skipped: already exists  
+Copying blob 52630fc75a18 skipped: already exists  
+Copying blob dd64bf2dd177 skipped: already exists  
+Copying blob b839dfae01f6 skipped: already exists  
+Copying blob ec1b04bf2eb2 skipped: already exists  
+Copying blob 47022ed985f7 skipped: already exists  
+Copying config 8f5251a103 done   | 
+Writing manifest to image destination
+[gotunnels] starting database…
+[gotunnels] waiting for 'db' to become ready (up to 60s)
+[gotunnels] 'db' is ready
+[gotunnels] starting frontend and its tunnel…
+[gotunnels] waiting for the frontend Quick Tunnel URL…
+[gotunnels] frontend: https://tomatoes-usd-biz-routine.trycloudflare.com
+[gotunnels] starting API and its tunnel…
+[gotunnels] waiting for the API Quick Tunnel URL…
+[gotunnels] api: https://leu-hammer-cities-pumps.trycloudflare.com
+[gotunnels] wrote config.json into frontend container
+
+[gotunnels] GoTunnels is up.
+  Web app : https://tomatoes-usd-biz-routine.trycloudflare.com
+  API     : https://leu-hammer-cities-pumps.trycloudflare.com
+  Instance: gotunnels-xdoyug (urls saved to tunnel-urls.txt)
+
+[gotunnels] tear down with: scripts/down.sh gotunnels-xdoyug
+[gotunnels] waiting 60s for the Quick Tunnels to settle, then printing their URL log lines…
+
+[gotunnels] Web app — tunnel URL (from: podman logs cloudflared-frontend):
+2026-12-24T21:42:07Z INF |  https://tomatoes-usd-biz-routine.trycloudflare.com                                        |
+
+[gotunnels] API — tunnel URL (from: podman logs cloudflared-api):
+2026-12-24T21:42:13Z INF |  https://leu-hammer-cities-pumps.trycloudflare.com                                         |
+
+
+real	2m29.212s
+user	1m36.692s
+sys	0m30.878s
+kushal@fedora:~/src/golang/GoTunnels$ 
