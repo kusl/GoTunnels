@@ -189,7 +189,7 @@ Tests run through one script, locally and in CI:
 ./scripts/test.sh all         # build + gofmt/go fix/vet + unit tests
 ./scripts/test.sh unit        # just unit tests
 ./scripts/test.sh vuln        # govulncheck (reachability-aware)
-./scripts/test.sh freshness   # bump deps, tidy, retest (drift check)
+./scripts/test.sh freshness   # bump deps + go patch, tidy, retest, report drift
 ```
 
 If you have Go installed it uses it directly; otherwise it runs the suite in a
@@ -200,12 +200,24 @@ call these script functions rather than embedding logic:
   build, vet, unit tests on every push/PR, plus a job that
   builds both images and smoke-tests the real stack against PostgreSQL.
 - `govulncheck.yaml` — vulnerability scan on push/PR and weekly.
-- `dependency-freshness.yaml` — weekly update-and-retest drift check.
+- `dependency-freshness.yaml` — weekly update-and-retest drift check; the
+  drift report lands in the job summary.
 
 Dependabot watches container base images (Containerfiles and `compose.yaml`)
 and Actions versions; the Go module
 graph is covered by `govulncheck` (call-graph aware, far less noise than
 Dependabot's Go alerts).
+
+`freshness` is also the upgrade path. Run it locally and it rewrites `go.mod`
+in place: every module to its latest release and the `go` directive to the
+newest patch of the current minor. It then lists what still needs a hand:
+OpenTelemetry `semconv/vX.Y.Z` import paths (`go get -u` never rewrites
+them), a new Go minor (move `GO_IMAGE` in `scripts/test.sh`,
+`Containerfile.api`, `docs/CONFIGURATION.md` and `go.mod` together), and
+`CURL_IMAGE` in `scripts/ci-container-test.sh`, which nothing tracks
+automatically. Builds always pull base images first (`up.sh`,
+`ci-container-test.sh`, and the containerized `test.sh`), so a cached Go
+image older than the `go` directive never meets `GOTOOLCHAIN=local`.
 
 ## Repository layout
 

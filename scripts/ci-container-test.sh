@@ -35,7 +35,7 @@ export GOTUNNELS_INSTANCE_ID="${GOTUNNELS_INSTANCE_ID:-$PROJECT}"
 NET="${PROJECT}_default"
 # Pinned, fully qualified (podman does not assume docker.io). busybox wget in
 # the caddy image can't do PUT/DELETE, hence a real curl.
-CURL_IMAGE="docker.io/curlimages/curl:8.23.0"
+CURL_IMAGE="docker.io/curlimages/curl:8.24.0"
 
 log "container test instance: $PROJECT"
 
@@ -122,8 +122,9 @@ assert_eq() { # GOT WANT LABEL
 # ---------------------------------------------------------------------------
 # 1) build both images
 # ---------------------------------------------------------------------------
-log "building images (Containerfile.api + Containerfile.frontend)…"
-dc -p "$PROJECT" build
+log "pulling base images and building (Containerfile.api + Containerfile.frontend)…"
+dc -p "$PROJECT" pull db || warn "image pull failed; using local copies"
+dc -p "$PROJECT" build --pull
 
 # ---------------------------------------------------------------------------
 # 2) database, then api + frontend (no tunnels in CI)

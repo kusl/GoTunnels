@@ -50,7 +50,7 @@ count=0
 while IFS= read -r ref; do
   name="$(printf '%s' "$ref" | sed -E 's/^\$\{([A-Za-z_][A-Za-z0-9_]*):?-.*$/\1/')"
   def="$(printf '%s' "$ref" | sed -E 's/^\$\{[A-Za-z_][A-Za-z0-9_]*:?-(.*)\}$/\1/')"
-  if ! printf '%s\n' "$out" | grep -q "^${name}="; then
+  if ! grep -q "^${name}=" <<<"$out"; then
     fail "compose.yaml: $name was not seeded"
   elif [ "$(value_of "$name" "$out")" != "$def" ]; then
     fail "compose.yaml: $name seeded as '$(value_of "$name" "$out")', want '$def'"
@@ -63,7 +63,7 @@ else
   pass "all $count defaulted compose.yaml references are seeded with their defaults"
 fi
 for name in GOTUNNELS_SIGNUP_IP_INTERVAL GOTUNNELS_AUTH_ATTEMPT_BURST GOTUNNELS_MAINTENANCE_INTERVAL GOTUNNELS_RP_ORIGIN_PATTERNS GOTUNNELS_API_UPSTREAM; do
-  if printf '%s\n' "$out" | grep -q "^${name}=" && [ "$(value_of "$name" "$out")" != "" ]; then
+  if grep -q "^${name}=" <<<"$out" && [ "$(value_of "$name" "$out")" != "" ]; then
     pass "$name seeded ($(value_of "$name" "$out"))"
   else
     fail "$name not seeded"
@@ -93,15 +93,15 @@ check() { # name want description
 }
 check PLAIN 5m "unset variable gets its default"
 check PRESET mine "set variable is not overridden"
-if printf '%s\n' "$out" | grep -q '^EMPTYSET=$'; then pass "set-but-empty variable is not overridden"; else fail "set-but-empty variable was overridden"; fi
+if grep -q '^EMPTYSET=$' <<<"$out"; then pass "set-but-empty variable is not overridden"; else fail "set-but-empty variable was overridden"; fi
 check SPACED "default-src 'self'; connect-src 'self' https:" "default with spaces and quotes survives"
 check STAR "https://*.trycloudflare.com" "default with '*' and ':' survives"
 check DASHONLY dash "\${NAME-default} form is seeded"
 check TWO_A a "first of two references on one line is seeded"
 check TWO_B b "second of two references on one line is seeded"
-if printf '%s\n' "$out" | grep -q '^EMPTYDEF=$'; then pass "empty default is seeded as empty"; else fail "empty default not seeded"; fi
-if printf '%s\n' "$out" | grep -q '^COMMENTED_VAR='; then fail "reference inside a comment was seeded"; else pass "references in comments are ignored"; fi
-if printf '%s\n' "$out" | grep -q '^NODEF='; then fail "reference without a default was seeded"; else pass "references without a default are left alone"; fi
+if grep -q '^EMPTYDEF=$' <<<"$out"; then pass "empty default is seeded as empty"; else fail "empty default not seeded"; fi
+if grep -q '^COMMENTED_VAR=' <<<"$out"; then fail "reference inside a comment was seeded"; else pass "references in comments are ignored"; fi
+if grep -q '^NODEF=' <<<"$out"; then fail "reference without a default was seeded"; else pass "references without a default are left alone"; fi
 
 if [ "$FAILED" -ne 0 ]; then
   printf '\nsome compose-defaults tests FAILED\n' >&2
