@@ -1,4 +1,4 @@
-cd ~/src/golang/GoTunnels/; time bash export.sh > docs/llm/vendor/output.txt
+cd ~/src/golang/GoTunnels/; time bash scripts/run.sh > docs/llm/vendor/output.txt;
 
 kushal@fedora:~/src/golang/GoTunnels$ cd ~/src/golang/GoTunnels/; time bash export.sh > docs/llm/vendor/output.txt
 
@@ -204,4 +204,4 @@ go: downloading github.com/golang/protobuf v1.5.4
 real	0m55.771s
 user	0m10.172s
 sys	0m5.359s
-kushal@fedora:~/src/golang/GoTunnels$ cd ~/src/golang/GoTunnels/; time bash export.sh > docs/llm/vendor/output.txt; time bash scripts/test.sh >> docs/llm/vendor/output.txt;
+kushal@fedora:~/src/golang/GoTunnels$ cd ~/src/golang/GoTunnels/; time bash scripts/run.sh > docs/llm/vendor/output.txt;
